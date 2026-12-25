@@ -1,0 +1,26 @@
+{
+  "name": "logseq-weread-sync",
+  "version": "0.1.0",
+  "description": "微信读书笔记同步：侧边栏管理有笔记的书籍，一键增量同步书摘与想法到书籍笔记页面",
+  "main": "dist/index.html",
+  "logseq": {
+    "id": "logseq-weread-sync",
+    "title": "微信读书笔记同步",
+    "icon": "dist/logo.svg",
+    "main": "dist/index.html"
+  },
+  "author": "mindbeta",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mindbeta/logseq-plugin-weread-sync.git"
+  },
+  "keywords": [
+    "logseq",
+    "logseq-plugin",
+    "weread",
+    "微信读书",
+    "bookmarks",
+    "notes"
+  ]
+}
